@@ -1,3 +1,20 @@
+.certification-heading {
+  position: relative;
+  padding: 2rem 0 0 2.5rem;
+}
+
+.certification-ornament {
+  position: absolute;
+  top: 0;
+  left: 0;
+  margin: 0;
+  color: var(--theme-color);
+  font: clamp(2px, 0.45vw, 4px)/1 monospace;
+  white-space: pre;
+  pointer-events: none;
+  user-select: none;
+}
+
 .certification-table {
   width: 100%;
   border-collapse: collapse;
