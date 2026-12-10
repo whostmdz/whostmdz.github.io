@@ -1952,28 +1952,25 @@ footer {
 /*stage css*/
 
 
-.experiences-layout {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) max-content;
-  column-gap: clamp(24px, 4vw, 72px);
+.page-container.experiences-layout {
+  position: relative;
+  max-width: 50rem;
+  margin-inline: auto;
 }
 
-.experiences-layout .experience-ornament {
-  grid-column: 2;
-  grid-row: 1 / span 2;
-  align-self: start;
-  font-size: clamp(10px, 1vw, 16px);
+.experience-ornament {
+  width: max-content;
+  margin: 32px auto 0;
+  font-size: 8px;
   user-select: none;
 }
 
-@media (max-width: 768px) {
-  .experiences-layout {
-    display: block;
-  }
-
+@media (min-width: 76rem) {
   .experiences-layout .experience-ornament {
-    width: max-content;
-    margin: 32px auto 0;
-    font-size: 8px;
+    position: absolute;
+    top: 0;
+    left: calc(100% + 1rem);
+    margin: 0;
+    font-size: min(16px, calc((100vw - 50rem - 4rem) / 64));
   }
 }
