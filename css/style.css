@@ -1951,3 +1951,29 @@ footer {
 
 /*stage css*/
 
+
+.experiences-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) max-content;
+  column-gap: clamp(24px, 4vw, 72px);
+}
+
+.experiences-layout .experience-ornament {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  align-self: start;
+  font-size: clamp(10px, 1vw, 16px);
+  user-select: none;
+}
+
+@media (max-width: 768px) {
+  .experiences-layout {
+    display: block;
+  }
+
+  .experiences-layout .experience-ornament {
+    width: max-content;
+    margin: 32px auto 0;
+    font-size: 8px;
+  }
+}
