@@ -1,0 +1,101 @@
+.certification-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--theme-surface);
+  font-size: clamp(0.75rem, 2.5vw, 0.9375rem);
+}
+
+.certification-table th,
+.certification-table td {
+  padding: clamp(0.45rem, 2vw, 1rem);
+  border-bottom: 1px solid var(--theme-border);
+  text-align: left;
+}
+
+.certification-table thead {
+  background: var(--theme-background-soft);
+  color: var(--theme-color-light);
+}
+
+.certification-table time {
+  white-space: nowrap;
+}
+
+.certification-issuer {
+  display: block;
+  color: var(--muted);
+  font-weight: normal;
+}
+
+.certification-preview,
+.certification-close {
+  border: 1px solid var(--theme-border);
+  border-radius: var(--radius-small);
+  background: var(--theme-background-soft);
+  color: var(--theme-text-color);
+  cursor: pointer;
+}
+
+.certification-preview {
+  display: block;
+  padding: 0;
+  overflow: hidden;
+}
+
+.certification-preview img {
+  display: block;
+  width: clamp(2.6rem, 11vw, 4.5rem);
+  height: auto;
+}
+
+.certification-preview:hover,
+.certification-close:hover {
+  border-color: var(--theme-color);
+}
+
+.certification-preview:focus-visible,
+.certification-close:focus-visible {
+  outline: 2px solid var(--theme-color-light);
+  outline-offset: 3px;
+}
+
+.certification-dialog {
+  position: fixed;
+  inset: 0;
+  width: min(32rem, calc(100% - 2rem));
+  max-height: calc(100% - 2rem);
+  margin: auto;
+  padding: clamp(1.25rem, 5vw, 2rem);
+  border: 1px solid var(--theme-border);
+  border-radius: var(--radius-small);
+  background: var(--theme-background-soft);
+  color: var(--theme-text-color);
+}
+
+.certification-dialog::backdrop {
+  background: rgba(0, 0, 0, 0.72);
+}
+
+.certification-dialog form {
+  text-align: right;
+}
+
+.certification-close {
+  padding: 0.5rem 0.75rem;
+}
+
+.certification-dialog dl {
+  margin: 1rem 0;
+}
+
+.certification-dialog dt {
+  color: var(--theme-color-light);
+}
+
+.certification-dialog dd + dt {
+  margin-top: 0.5rem;
+}
+
+.certification-dialog a {
+  color: var(--theme-color-light);
+}

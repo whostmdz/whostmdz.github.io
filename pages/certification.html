@@ -7,8 +7,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Space+Mono&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../css/style.css">
-  <link rel="icon" type="image/x-icon" href="assets/mraw.gif">
-  <title>whostmdz</title>
+  <link rel="stylesheet" href="../css/certification.css">
+  <link rel="icon" type="image/png" href="../assets/logo.png">
+  <title>Certifications - whostmdz</title>
 </head>
 <body>
   <div id="blob"></div>
@@ -26,34 +27,123 @@
       <ul>
         <li><a href="projets.html">Projets</a></li>
         <li><a href="experiences.html">Expériences</a></li>
-        <li><a href="/pages/certification.html">Certification</a></li>  
+        <li><a href="certification.html" aria-current="page">Certifications</a></li>
         <li><a href="veille.html">Veille</a></li>
-        <li><a href="contact.html">Contact</a></li> 
+        <li><a href="contact.html">Contact</a></li>
       </ul>
     </nav>
-    </header>
+  </header>
 
-    <main class="content-page">
-        <div class="page-container">
-          <div class="page-header">
-            <h1>Mes certifications</h1>
-            <p>
-                Voici mes certifications.
-            </p>
-            </div>
-            
-            <div class="contact-info">
-                <section class="contact-section">
-                  <h3>HackerRank</h3>
-                  <p>
-                    SQL (Intermediate) - 12/03/26.
-                  </p>
-      
-                </section>
-        </div>   
-        
-        
-        
-    </main>
+  <main class="content-page">
+    <div class="page-container">
+      <div class="page-header">
+        <h1>Mes certifications</h1>
+        <p>Sélectionne une image pour consulter la fiche et accéder au justificatif.</p>
+      </div>
+      <table class="certification-table" aria-label="Certifications obtenues">
+        <thead>
+          <tr>
+            <th scope="col">Aperçu</th>
+            <th scope="col">Certification</th>
+            <th scope="col">Date</th>
+          </tr>
+        </thead>
+        <tbody>
+
+            <!-- CERTIF SQL-->
+
+          <tr>
+            <td>
+              <button class="certification-preview" type="button" data-certification="sql-intermediate"
+                aria-haspopup="dialog" aria-label="Voir la fiche SQL (Intermediate)">
+                <img src="../assets/certifications/sql.png" width="72" height="56" alt="">
+              </button>
+            </td>
+            <th scope="row">
+              SQL (Intermediate)
+              <span class="certification-issuer">HackerRank</span>
+            </th>
+            <td><time datetime="2026-03-12">12/03/2026</time></td>
+          </tr>
+          <!-- CERTIF ANSSI-->
+          <tr>
+            <td>
+              <button class="certification-preview" type="button"
+                data-certification="anssi"
+                aria-haspopup="dialog"
+                aria-label="Voir la fiche SecNum académie">
+                <img src="../assets/certifications/anssi.jpg"
+                  width="72" height="56" alt="">
+              </button>
+            </td>
+            <th scope="row">
+                SecNum Académie
+              <span class="certification-issuer">Amazon Web Services</span>
+            </th>
+            <td><time datetime="2026-11-18">18/11/2026</time></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+        <!-- FICHE SQL-->
+
+    <dialog class="certification-dialog" id="sql-intermediate" aria-labelledby="sql-intermediate-title">
+      <form method="dialog">
+        <button class="certification-close" autofocus>Fermer</button>
+      </form>
+      <h2 id="sql-intermediate-title">SQL (Intermediate)</h2>
+      <dl>
+        <dt>Organisme</dt>
+        <dd>HackerRank</dd>
+        <dt>Date d’obtention</dt>
+        <dd><time datetime="2026-03-12">03 décembre 2026</time></dd>
+        <dt>Domaine</dt>
+        <dd>Bases de données et requêtes SQL de niveau intermédiaire</dd>
+      </dl>
+      <h3>Justificatif</h3>
+      <p>
+        <a href="/assets/certifications/sql.png">Voir le certificat</a>
+      </object></p>
+    </dialog>
+
+    <!-- FICHE ANSSI-->
+
+    <dialog class="certification-dialog" id="anssi"
+  aria-labelledby="anssi">
+  <form method="dialog">
+    <button class="certification-close" autofocus>Fermer</button>
+  </form>
+
+  <h2 id="aws-cloud-practitioner-title">SecNum Académie - ANSSI</h2>
+
+  <dl>
+    <dt>Organisme</dt>
+    <dd>SecNum Académie</dd>
+
+    <dt>Date d’obtention</dt>
+    <dd><time datetime="2026-11-18">11 septembre 2025</time></dd>
+
+    <dt>Domaine</dt>
+    <dd>Notions de base de la sécurité des systèmes d’information</dd>
+  </dl>
+
+  <h3>Justificatif</h3>
+  <a href="../assets/certifications/anssi.jpg">
+    Voir le certificat
+  </a>
+</dialog>
+
+
+
+
+  </main>
+
+  <footer>
+    <p>design with &lt;3 - whostmdz</p>
+  </footer>
+
+  <script src="../js/main.js"></script>
+  <script src="../js/certification.js"></script>
 </body>
 </html>
