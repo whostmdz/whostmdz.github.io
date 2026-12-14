@@ -1974,3 +1974,32 @@ footer {
     font-size: min(16px, calc((100vw - 50rem - 4rem) / 64));
   }
 }
+
+/* Dessin floral de la page Projets */
+.projects-layout {
+  position: relative;
+}
+
+.project-ornament {
+  width: max-content;
+  margin: 32px auto 0;
+  font-size: min(8px, 1.6vw);
+  pointer-events: none;
+  user-select: none;
+}
+
+@media (min-width: 76rem) {
+  .projects-layout {
+    --project-width: min(var(--content-width), 64vw);
+    max-width: var(--project-width);
+  }
+
+  .project-ornament {
+    position: absolute;
+    top: 0;
+    right: calc(100% + 1rem);
+    margin: 0;
+    /* Répartit la marge gauche entre les 53 colonnes du dessin. */
+    font-size: min(16px, calc((100vw - var(--project-width) - 4rem) / 106));
+  }
+}
