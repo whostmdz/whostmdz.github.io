@@ -20,6 +20,14 @@
       margin-bottom: 28px;
     }
 
+    .veille-sources {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 20px;
+      margin-bottom: 24px;
+    }
+    .veille-sources a { color: var(--theme-text-color); text-decoration: underline; }
+
     .veille-search {
       flex: 1 1 240px;
       background: transparent;
@@ -246,6 +254,13 @@
         <h1>Veille Informatique</h1>
         <p>Flux RSS agrégé — sécurité, reverse/pwn, Linux, dev, actu tech.</p>
       </div>
+
+      <nav class="veille-sources" aria-label="Sources de veille en cybersécurité">
+        <a href="https://www.cert.cyber.gouv.fr/">CERT-FR</a>
+        <a href="https://www.it-connect.fr/">IT-Connect</a>
+        <a href="https://www.bleepingcomputer.com/news/security/">BleepingComputer</a>
+        <a href="https://bonjourlafuite.eu.org/">Bonjour la fuite</a>
+      </nav>
 
       <div class="veille-toolbar">
         <input
