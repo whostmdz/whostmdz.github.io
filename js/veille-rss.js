@@ -8,7 +8,10 @@
 const RSS_FEEDS = [
   // Sécurité générale
   { url: 'https://www.undernews.fr/feed',                                                    cat: 'Sécurité',       source: 'UnderNews'       },
-  { url: 'https://www.cert.ssi.gouv.fr/feed/',                                              cat: 'Sécurité',       source: 'CERT-FR'         },
+  { url: 'https://www.cert.cyber.gouv.fr/feed/',                                              cat: 'Sécurité',       source: 'CERT-FR'         },
+  { url: 'https://www.it-connect.fr/actualites/actu-securite/feed/',                        cat: 'Sécurité',       source: 'IT-Connect'   },
+  { url: 'https://www.bleepingcomputer.com/feed/',                                          cat: 'Sécurité',       source: 'BleepingComputer'},
+  { url: 'https://bonjourlafuite.eu.org/feed.xml',                                          cat: 'Sécurité',       source: 'Bonjour la fuite'},
   { url: 'https://feeds.feedburner.com/TheHackersNews',                                     cat: 'Sécurité',       source: 'The Hacker News' },
   { url: 'https://www.schneier.com/feed/atom/',                                             cat: 'Sécurité',       source: 'Schneier on Sec' },
   { url: 'https://phrack.org/index_latest',                                                 cat: 'Sécurité',       source: 'Phrack'},
