@@ -8,7 +8,14 @@
 const RSS_FEEDS = [
   // Sécurité générale
   { url: 'https://www.undernews.fr/feed',                                                    cat: 'Sécurité',       source: 'UnderNews'       },
-  { url: 'https://www.cert.ssi.gouv.fr/feed/',                                              cat: 'Sécurité',       source: 'CERT-FR'         },
+  { url: 'https://www.cert.cyber.gouv.fr/feed/',                                              cat: 'Sécurité',       source: 'CERT-FR'         },
+  { url: 'https://www.it-connect.fr/actualites/actu-securite/feed/',                        cat: 'Sécurité',       source: 'IT-Connect'   },
+  { url: 'https://www.bleepingcomputer.com/feed/',                                          cat: 'Sécurité',       source: 'BleepingComputer'},
+  { url: 'https://bonjourlafuite.eu.org/feed.xml',                                          cat: 'Sécurité',       source: 'Bonjour la fuite'},
+  { url: 'https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=microsoft-entra-blog', cat: 'Sécurité', source: 'Microsoft Entra Blog' },
+  { url: 'https://cyberveille.esante.gouv.fr/alertes-et-vulnerabilites/rss.xml', cat: 'Sécurité', source: 'CERT Santé' },
+  { url: 'https://www.cnil.fr/fr/rss.xml', cat: 'Sécurité', source: 'CNIL' },
+  { url: 'https://thedfirreport.com/feed/', cat: 'Sécurité', source: 'The DFIR Report' },
   { url: 'https://feeds.feedburner.com/TheHackersNews',                                     cat: 'Sécurité',       source: 'The Hacker News' },
   { url: 'https://www.schneier.com/feed/atom/',                                             cat: 'Sécurité',       source: 'Schneier on Sec' },
   { url: 'https://phrack.org/index_latest',                                                 cat: 'Sécurité',       source: 'Phrack'},
