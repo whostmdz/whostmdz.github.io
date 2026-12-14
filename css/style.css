@@ -1984,8 +1984,24 @@ footer {
   width: max-content;
   margin: 32px auto 0;
   font-size: min(8px, 1.6vw);
-  pointer-events: none;
+  display: block;
+  text-decoration: none;
   user-select: none;
+}
+
+.project-ornament .ascii-art {
+  margin: 0;
+  font-size: inherit;
+}
+
+.project-ornament:hover .ascii-art,
+.project-ornament:focus-visible .ascii-art {
+  opacity: 1;
+}
+
+.project-ornament:focus-visible {
+  outline: 2px dashed var(--theme-color);
+  outline-offset: 4px;
 }
 
 @media (min-width: 76rem) {
